@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>YazBoz • 101</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="screenMode" class="screen">
+    <h1 class="title">101</h1>
+    <div class="modeGrid">
+      <button id="btnTekli" class="btn modeBtn">TEKLİ</button>
+      <button id="btnEsli" class="btn modeBtn">EŞLİ</button>
+    </div>
+  </section>
+
+  <section id="screenGame" class="screen hidden">
+    <header class="topbar">
+      <div class="badges">
+        <span id="badgeMode" class="badge">Tekli</span>
+        <span class="badge">El: <span id="handNo">1</span></span>
+      </div>
+      <div class="topActions">
+        <button id="btnUndo" class="btn pill">Geri</button>
+        <button id="btnMenu" class="btn pill">Menü</button>
+      </div>
+    </header>
+
+    <div class="tablePanel">
+      <div class="tableWrap">
+        <table class="scoreTable">
+          <thead><tr id="rowNames"></tr></thead>
+          <tbody id="tbodyHands"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="controlPanel">
+      <div class="cpHead">
+        <div class="cpTitle">Taş Girme</div>
+        <div class="cpSub">Aktif: <span id="activeName">Ahmet</span></div>
+      </div>
+
+      <div class="stoneRow">
+        <input id="inpStone" class="inp" type="number" inputmode="numeric" placeholder="Taş" />
+        <button id="btnSaveStone" class="btn save">KAYDET</button>
+      </div>
+
+      <div class="btnGrid">
+        <button id="btnCeza" class="btn dark"><span class="txt red">CEZA +101</span> <span class="x" id="xCeza">x0</span></button>
+        <button id="btnKafa" class="btn dark"><span class="txt green">KAFA -101</span> <span class="x" id="xKafa">x0</span></button>
+
+        <button id="btnSiler" class="btn dark">SİLER</button>
+        <button id="btnCiftSiler" class="btn dark">ÇİFTLE SİLER</button>
+
+        <button id="btn202" class="btn dark">202</button>
+        <button id="btn800" class="btn dark">800</button>
+
+        <button id="btnElOkey" class="btn dark wide2">EL OKEY</button>
+      </div>
+
+      <div class="note" id="note"></div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
